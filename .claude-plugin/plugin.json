@@ -1,0 +1,13 @@
+{
+  "name": "claude-setup-optimizer",
+  "version": "1.0.0",
+  "description": "Analyzes and optimizes Claude Code configuration files to eliminate redundancy, reduce token waste, and consolidate fragmented rules",
+  "author": {
+    "name": "Moe",
+    "url": "https://github.com/mrmoe28"
+  },
+  "homepage": "https://github.com/mrmoe28/claude-setup-optimizer",
+  "repository": "https://github.com/mrmoe28/claude-setup-optimizer",
+  "license": "MIT",
+  "keywords": ["optimization", "configuration", "tokens", "setup", "rules", "memory", "claude-code"]
+}
